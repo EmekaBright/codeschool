@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; background-color: lightcyan; color: darkslategray; padding: 20px;">
+    <!-- Student Registration Form -->
+    <h1 style="background-color: lightblue; color: black; border: 2px solid darkblue; padding: 10px; margin: 2px; border-radius: 1cap;" >Student Registration Form</h1>
+    <p>
+   <h3 style="background-color: lightblue; color: black; border:2px solid darkblue; padding: 5px; margin: 2px; border-radius: 1cap;">Welcome to the student registration portal <br>
+    Please fill out the form below to register for the upcoming semester.
+    All fields marked with an asterisk (*) are required.</h3>
+    </p>
+    <form action="/submit_registration" method="post">
+        <label for="name">*Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <hr>
+
+        <label for="email">*Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <hr>
+        
+        <label for="matricNumber">*Matriculation Number:</label><br>
+        <input type="text" id="matricNumber" name="matricNumber" required><br><br>
+        <hr>
+
+        <label for="phone">*Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+        <hr>
+
+        <label for="gender">*Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label><br><br>
+
+        <label for="hostel_accomodation">*Hostel Accommodation:</label><br>
+        <input type="checkbox" id="hostel_accomodation" name="hostel_accomodation" value="yes" required>
+        <label for="hostel_accomodation">Yes</label><br><br>
+
+        <label for="course">*Course Selection:</label><br>
+        <select id="course" name="course" required>
+            <option value="">--Please choose a course--</option>
+            <option value="cyber_security">Cyber Security</option>
+            <option value="software_engineering">Software Engineering</option>
+            <option value="data_science">Data Science</option>
+            <option value="digital_networks">Digital Networks</option>
+        </select><br><br>
+
+        <label for="composition">Please state five reasons you wish to study at this institution:</label><br>
+        <textarea id="composition" name="composition" rows="6" cols="50">
+        1.
+        2.
+        3.
+        4.
+        5.
+        </textarea><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <table style="width:100%; margin-top: 20px; ">
+        <tr>
+            <td>COLAB Socials</td>
+            <td>COLAB Heads</td>
+            <td>COLAB Venues</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="https://www.facebook.com/colabunilag" target="_blank">Facebook</a><br>
+                <a href="https://www.instagram.com/colabunilag" target="_blank">Instagram</a><br>
+                <a href="https://www.linkedin.com/company/colab-unilag" target="_blank">LinkedIn</a><br>
+                <a href="https://twitter.com/colabunilag" target="_blank">Twitter</a><br>
+            </td>
+            <td>
+                <p>Dr. Adebayo Ogunleye</p>
+                <p>Dr. Adewale Ogunleye</p>
+                <p>Dr. Olamide Adeyemi</p>
+            </td>
+            <td>
+                <p>Building 1, Room 101</p>
+                <p>Building 2, Room 205</p>
+                <p>Building 3, Room 302</p>
+            </td>
+        </tr>
+    </table>
+    <!--EMBBEDDED MEDIA-->
+    <iframe src="https://www.youtube.com/watch?v=a2zPi8TtEs4&pp=0gcJCaIKAYcqIYzv" title="Welcome"
+    width="560" height="315" frameborder="0" allowfullscreen></iframe>
+    
+    <!--NAVIGATION BAR-->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About Us</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact Us</a>
+    </nav>
+</body>
+</html>
